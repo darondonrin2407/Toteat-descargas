@@ -1,25 +1,19 @@
 {
   "_nota": "Catálogo público de versiones. Lo leen los programas para avisar de versiones nuevas.",
-  "actualizado": "2026-11-05",
+  "actualizado": "2026-11-26",
   "herramientas": {
     "exportador": {
       "titulo": "Exportador de Ventas Toteat",
-      "version": "2.4.2",
-      "fecha": "2026-11-03",
-      "notas": "El ZIP vuelve a traer el tablero «Consolidado_Ventas_Toteat.html» para unir los reportes de varios locales.",
-      "pagina": "https://github.com/darondonrin2407/toteat-descargas/releases/tag/exportador-v2.4.2",
+      "version": "2.4.3",
+      "fecha": "2026-11-26",
+      "notas": "Cambio (vueltas) por forma de pago: la hoja «Formas de Pago» trae al final «Cambio» y «Monto neto» (monto recibido menos el cambio). El cambio se resta del pago en efectivo (si ninguno lo cubre, del de mayor monto). «Monto por cada forma de pago de la factura» (hoja Ventas) queda neto de cambio. El tablero consolidado usa el monto neto. Validado con 165 órdenes reales con cambio: en todas, pagos netos = total de la factura.",
+      "pagina": "https://github.com/darondonrin2407/toteat-descargas/releases/tag/exportador-v2.4.3",
       "archivos": {
         "Windows": {
           "nombre": "Exportador_Ventas_Toteat_Windows.zip",
-          "url": "https://github.com/darondonrin2407/toteat-descargas/releases/download/exportador-v2.4.2/Exportador_Ventas_Toteat_Windows.zip",
-          "sha256": "1364751ad1c2bc6f7f77ec2d1cbad3f7fde33994326bd92c6abbd2463abfe69e",
-          "bytes": 15966924
-        },
-        "Mac": {
-          "nombre": "Exportador_Ventas_Toteat_Mac.zip",
-          "url": "https://github.com/darondonrin2407/toteat-descargas/releases/download/exportador-v2.4.2/Exportador_Ventas_Toteat_Mac.zip",
-          "sha256": "7d6c84db0d386900abb6eab02c69ba442e2e788145855bcd3b7868e7fa02924a",
-          "bytes": 14736463
+          "url": "https://github.com/darondonrin2407/toteat-descargas/releases/download/exportador-v2.4.3/Exportador_Ventas_Toteat_Windows.zip",
+          "sha256": "4eb7e1df3c72791ea927022b5e8aa7c03c87cfa8f09dbbb4672bdd7c2d22e540",
+          "bytes": 15985337
         }
       }
     },
